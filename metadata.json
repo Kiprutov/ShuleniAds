@@ -1,0 +1,8 @@
+{
+  "name": "shuleni.co.ke Launch",
+  "description": "Google I/O-inspired product launch animation and showcase for shuleni.co.ke, the unified school management platform for Kenyan schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
